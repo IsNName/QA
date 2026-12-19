@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1f4f7">
+  <meta name="description" content="ระบบทดสอบการใช้งานเว็บไซต์ สำหรับผู้ทดสอบที่ได้รับสิทธิ์เท่านั้น">
+  <title>Internal QA Testing Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="locked">
+  <main class="gate-screen" id="gate" aria-labelledby="gate-title">
+    <div class="gate-grid-lines" aria-hidden="true"></div>
+    <header class="gate-header">
+      <a class="gate-brand" href="#gate"><span class="protocol-mark">QA</span><span>INTERNAL<br>QA PORTAL</span></a>
+      <div class="gate-header-status"><span class="live-dot"></span> QA-ACCESS.TEST <span class="status-divider">/</span> TEST ENVIRONMENT</div>
+    </header>
+    <div class="gate-layout">
+      <section class="gate-pitch">
+        <p class="gate-kicker"><span class="kicker-line"></span> SECURE WORKFLOW // QUALITY ASSURANCE</p>
+        <h1 id="gate-title">INTERNAL<br><span>QA</span><br>PORTAL</h1>
+        <p class="gate-lede">ระบบทดสอบการใช้งานเว็บไซต์<br>สำหรับผู้ทดสอบที่ได้รับสิทธิ์เท่านั้น</p>
+        <div class="service-card">
+          <div class="service-card-mark" aria-hidden="true">QA</div>
+          <div class="service-card-info"><span class="micro-label">SERVICE PROFILE</span><strong>Web Validation Service</strong><small>ENVIRONMENT: STAGING VALIDATION</small></div>
+        </div>
+        <div class="gate-readout"><span>SERVICE STATUS <b>ACTIVE</b></span><span>SESSION MODE <b>REVIEW</b></span><span>REGION <b>LOCAL</b></span></div>
+      </section>
+      <section class="login-card" aria-labelledby="login-title">
+        <div class="card-topline"><span>TESTER ACCESS</span><span>SIMULATION / 01</span></div>
+        <div class="card-emblem" aria-hidden="true"><span></span><span></span><span></span></div>
+        <p class="card-kicker">INTERNAL QA // SIGN IN</p>
+        <h2 id="login-title">ตรวจสอบสิทธิ์ผู้ทดสอบ</h2>
+        <p class="card-intro">กรอกข้อมูลประจำตัวเพื่อเข้าสู่ระบบทดสอบ</p>
+        <div class="demo-notice"><span class="notice-dot"></span><span>SECURE ACCESS — สำหรับผู้ทดสอบที่ได้รับอนุญาตเท่านั้น</span></div>
+        <form id="entry-form" autocomplete="off" novalidate>
+          <label for="player-id">USER ID</label>
+          <input id="player-id" name="player-id" type="text" placeholder="กรอกชื่อผู้ใช้" autocomplete="off" spellcheck="false">
+          <label for="party-code">PASSWORD</label>
+          <input id="party-code" name="party-code" type="password" placeholder="กรอกรหัสผ่านทดสอบ" autocomplete="off" spellcheck="false">
+          <p class="demo-hint">ACCESS POLICY: <strong>AUTHORIZED USERS ONLY</strong> <span>ใช้ข้อมูลประจำตัวที่ได้รับสิทธิ์เท่านั้น</span></p>
+          <button class="enter-button" type="submit">เข้าสู่ระบบ <span aria-hidden="true">→</span></button>
+          <p class="entry-message" id="entry-message" aria-live="polite"></p>
+        </form>
+        <div class="card-footnote"><span>TEST ENVIRONMENT</span><span>SESSION STATUS: ACTIVE</span></div>
+      </section>
+    </div>
+    <footer class="gate-footer"><span>INTERNAL QA TESTING PORTAL</span><span>SECURE ACCESS FLOW</span><span>DOMAIN: QA-ACCESS.TEST</span></footer>
+    <span class="gate-cross cross-one" aria-hidden="true">+</span><span class="gate-cross cross-two" aria-hidden="true">+</span>
+  </main>
+
+  <main class="gate-screen review-console" id="review-console" hidden aria-labelledby="review-title">
+    <div class="gate-grid-lines" aria-hidden="true"></div>
+    <header class="gate-header">
+      <a class="gate-brand" href="#review-console"><span class="protocol-mark">QA</span><span>INTERNAL<br>QA PORTAL</span></a>
+      <div class="gate-header-status"><span class="live-dot"></span> QA-ACCESS.TEST <span class="status-divider">/</span> TEST ENVIRONMENT</div>
+    </header>
+    <div class="gate-layout review-layout">
+      <section class="gate-pitch review-overview">
+        <p class="gate-kicker"><span class="kicker-line"></span> SYSTEM OPERATIONS // QA CONSOLE</p>
+        <h1 id="review-title">TEST<br><span>SESSION</span><br>REVIEW</h1>
+        <p class="gate-lede">ระบบตรวจสอบผลลัพธ์การทดสอบ<br>และสถานะการแสดงผลของเว็บไซต์</p>
+        <div class="service-card">
+          <div class="service-card-mark" aria-hidden="true">QA</div>
+          <div class="service-card-info"><span class="micro-label">ACTIVE SESSION</span><strong>Web Validation Service</strong><small>SESSION ID: QA-REVIEW-024</small></div>
+        </div>
+        <div class="gate-readout"><span>SESSION STATUS <b>READY</b></span><span>REPORT QUEUE <b>01 ITEM</b></span><span>REGION <b>LOCAL</b></span></div>
+      </section>
+      <section class="review-card" aria-labelledby="report-title">
+        <div class="card-topline"><span>SESSION SUMMARY</span><span>REPORT / 02</span></div>
+        <div class="card-emblem" aria-hidden="true"><span></span><span></span><span></span></div>
+        <p class="card-kicker">QUALITY REVIEW // READY</p>
+        <h2 id="report-title">รายงานสถานะระบบ</h2>
+        <p class="card-intro">การตรวจสอบเบื้องต้นเสร็จสมบูรณ์ กรุณาเปิดรายงานเพื่อดูรายละเอียด</p>
+        <ul class="review-checks">
+          <li><span>PAGE RENDERING</span><b>VERIFIED</b></li>
+          <li><span>SESSION STATUS</span><b>ACTIVE</b></li>
+          <li><span>REPORT PACKAGE</span><b>READY</b></li>
+        </ul>
+        <button class="enter-button review-open-button" id="open-review-report" type="button">เปิดรายงานฉบับเต็ม <span aria-hidden="true">→</span></button>
+        <div class="card-footnote"><span>AUTHORIZED SESSION</span><span>LOCAL REVIEW</span></div>
+      </section>
+    </div>
+    <footer class="gate-footer"><span>INTERNAL QA TESTING PORTAL</span><span>SESSION REVIEW CONSOLE</span><span>DOMAIN: QA-ACCESS.TEST</span></footer>
+    <span class="gate-cross cross-one" aria-hidden="true">+</span><span class="gate-cross cross-two" aria-hidden="true">+</span>
+  </main>
+
+  <div class="birthday-app" id="birthday-app" hidden>
+    <div class="page-grain" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="กลับไปด้านบน"><span class="brand-mark">BP</span> BIRTHDAY PROTOCOL</a>
+      <nav aria-label="เมนูหลัก"><a href="#evidence">PLAYER STATS</a><a href="#album">PARTY LOG</a><a href="#wishes">FINAL ROUND</a></nav>
+      <button class="top-sticker top-sound" id="bgm-toggle" type="button" aria-pressed="false"><span class="sound-state-dot" aria-hidden="true"></span><span id="bgm-toggle-label">เปิดเสียงเพลง</span></button>
+    </header>
+    <main id="top">
+      <section class="hero wrap">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> LIVE // OPERATION: BDAY</div>
+          <p class="tiny-intro">ว้ายยย แม่มาแล้ว! วันนี้แมตช์นี้มีตัวแม่คนเดียว</p>
+          <h1>HAPPY<br><span>BIRTH</span><span class="word-day">DAY!</span></h1>
+          <div class="hero-name-row"><span class="hero-star" aria-hidden="true"></span><span class="hero-name">papraew / ตัวแม่ประจำแมตช์</span><span class="hero-star" aria-hidden="true"></span></div>
+          <p class="hero-text">สุขสันต์วันเกิดนะแพรว ขอให้ข้าวโพดแน่นโต๊ะ มีของอร่อยทุกมื้อ<br>กินช้าได้เต็มที่จ้ะ เพื่อนแก๊งนี้นั่งเมาท์รอได้อีกหลายซีซัน</p>
+          <div class="hero-actions"><a class="button button-dark" href="#album">เปิดแฟ้มภารกิจ <span aria-hidden="true">↓</span></a><button class="button button-outline wish-action" id="wish-button" type="button">สุ่มคำอวยพร <span class="button-star" aria-hidden="true"></span></button><button class="button button-outline belch-button" id="belch-button" type="button"><span class="sound-wave" aria-hidden="true"></span> กดเลยแม่ เรอทักทายตัง</button></div>
+          <p class="wish-pop" id="wish-pop" aria-live="polite"></p>
+          <div class="hero-footnote"><span class="tiny-signal" aria-hidden="true"></span> ตังมึนเป็นช่วง ๆ แต่ตั้งใจอวยพรแม่สุดใจนะจ๊ะ</div>
+        </div>
+        <div class="hero-art" aria-label="ภาพเจ้าของวันเกิด">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="photo-frame hero-photo" data-photo="assets/backpack.jpg" role="button" tabindex="0" aria-label="เปิดรูปผู้เล่นคนสำคัญ"><img id="hero-photo" src="assets/backpack.jpg" alt="แพรวชูสองนิ้วพร้อมกระเป๋าเป้" fetchpriority="high"><span class="photo-tag">MAIN PLAYER<br>ENERGY</span><span class="photo-caption">อุปกรณ์พร้อม ตัวแม่พร้อม เลือกแผนก่อนออกตัว</span></div>
+          <div class="burst burst-top">it’s<br>her<br>day!</div>
+          <span class="sticker sticker-heart" aria-hidden="true"></span><span class="sticker sticker-star" aria-hidden="true"></span>
+          <div class="mini-note">วันนี้แม่<br>คุมเกมทุกด่าน<br><span>เพื่อนพยักหน้ารอแล้ว</span></div>
+        </div>
+        <div class="hero-bottom-note"><span class="note-icon" aria-hidden="true">!</span><b>เมาท์จากตัง</b><span>คนทำเว็บคนเดียวอาจเรอคั่นระหว่างภารกิจ แต่พร้อมซัพพอร์ตแม่ทุกด่านจ้ะ</span><span class="note-arrow" aria-hidden="true">↗</span></div>
+      </section>
+      <section class="ticker" aria-label="แถบข้อความจากตังและเพื่อน ๆ"><div class="ticker-track"><span>ข้าวโพดปังปุริเย่</span><i>×</i><span>กินช้าแต่อร่อยทุกคำ</span><i>×</i><span>เอาชัวร์ระดับตัวแม่</span><i>×</i><span>วันนี้แม่คุมเกมทุกด่าน</span><i>×</i><span>แก๊งนี้รักแพรวนะจ๊ะ</span><i>×</i><span>ข้าวโพดปังปุริเย่</span><i>×</i><span>กินช้าแต่อร่อยทุกคำ</span><i>×</i><span>เอาชัวร์ระดับตัวแม่</span><i>×</i><span>วันนี้แม่คุมเกมทุกด่าน</span><i>×</i><span>แก๊งนี้รักแพรวนะจ๊ะ</span><i>×</i></div></section>
+      <section class="proof wrap" id="evidence">
+        <div class="section-kicker">PLAYER STATS / ขอเมาท์ถึงแม่หน่อย <span>02 / VERIFIED BY THE PARTY</span></div>
+        <div class="proof-heading"><h2>สกิลติดตัวของแพรว<br>ที่แก๊ง <em>กรี๊ดให้แล้ว</em></h2><p>ลงสนามด้วยกันมาหลายซีซัน<br>มีหลักฐานแน่นกว่าคนทำเว็บมีสติอีกค่ะ</p></div>
+        <div class="stats-grid">
+          <article class="stat-card stat-pink"><span class="stat-number">01</span><div class="stat-icon stat-icon-corn" aria-hidden="true"><i></i></div><h3>ข้าวโพดคือไอเทมตัวมารดา</h3><p>ข้าวโพดเข้าโต๊ะเมื่อไร ความสุขแม่พุ่งแบบกด MVP ปังมากค่ะ</p><span class="stat-stamp">CORE ITEM</span></article>
+          <article class="stat-card stat-yellow"><span class="stat-number">02</span><div class="stat-icon stat-icon-clock" aria-hidden="true">SLOW</div><h3>กินช้าแต่อร่อยทุกคำ</h3><p>เพื่อนจบมื้อแล้ว แม่ยังเอนจอยคำสุดท้ายอย่างมีคุณภาพ</p><span class="stat-stamp">NO RUSH</span></article>
+          <article class="stat-card stat-blue"><span class="stat-number">03</span><div class="stat-icon stat-icon-check" aria-hidden="true">A+</div><h3>รอบคอบ เอาชัวร์</h3><p>เช็กแล้วเช็กอีกจนเพื่อนเหนื่อยแทน แต่ผลลัพธ์คือไว้ใจได้ เลิศนะเธอ</p><span class="stat-stamp">STRATEGIST</span></article>
+          <article class="stat-card stat-coral"><span class="stat-number">04</span><div class="stat-icon stat-icon-buffer" aria-hidden="true"><span>...</span></div><h3>ผู้จัดทำ: ตัง</h3><p>ตังอาจเรอแล้วลืมกดบันทึก ขอเวลาตั้งสติสามวิ ว้าย กลับมาลุยต่อได้แล้ว</p><span class="stat-stamp">BUFFERING</span></article>
+        </div>
+      </section>
+      <section class="agent-section wrap" aria-labelledby="agent-title">
+        <div class="section-kicker">AGENT SELECT / เลือกตัวละครประจำแก๊ง <span>01 / LOCKED IN</span></div>
+        <article class="agent-card reveal-item">
+          <div class="agent-photo agent-art" aria-hidden="true"><span class="agent-art-kicker">LOADOUT / CORN EDITION</span><span class="agent-corn-icon"><i></i></span><span class="agent-art-name">CORN<br>MAIN</span><span class="agent-rank">PARTY MVP</span></div>
+          <div class="agent-info"><p class="agent-kicker">DUELIST / CORN SPECIALIST</p><h2 id="agent-title">AGENT<br><span>ข้าวโพด</span></h2><p class="agent-description">ตัวมารดาสายข้าวโพด สกิลกินช้าแต่ชัวร์ ปังทุกคำ จึ้งตั้งแต่เลือกตัวละครเลยค่ะแม่</p><div class="agent-skills"><div><span>SKILL 01</span><b>กินช้าแต่ชัวร์</b><small>ใช้เวลาชาร์จนาน แต่จบทุกคำอย่างเอร็ดอร่อย</small></div><div><span>SKILL 02</span><b>ตรวจซ้ำสามรอบ</b><small>ล็อกแผนเมื่อมั่นใจ แล้วเดินเกมได้อย่างน่าเชื่อถือ</small></div><div class="agent-skill-wide"><span>ULTIMATE</span><b>เจอของที่ใช่ ตัดสินใจเด็ดขาด</b><small>ชอบก็ชอบสุดใจ ไม่ใช่ก็ไม่เอาเลย ไม่มีตรงกลางจ้ะ</small></div></div><div class="like-meter"><span class="like-title">ค่าความชอบ / มีแค่ 2 ระดับ</span><div class="like-levels"><b class="like-loved">ชอบสุดใจ</b><b class="like-nope">ไม่เอาเลย</b></div><p>ข้าวโพด: <strong>ชอบสุดใจ</strong> — ล็อกคำตอบเข้าคลังของโปรดแล้วจ้ะ</p></div><div class="agent-stats"><span>TEAM TRUST <b>100/100</b></span><span>CARE LEVEL <b>S+</b></span><span>CORN STATUS <b>LOCKED</b></span></div></div>
+        </article>
+      </section>
+      <section class="album-section" id="album"><div class="wrap album-wrap">
+        <div class="album-head"><div><div class="section-kicker">PARTY LOG / หลักฐานในแมตช์นี้</div><h2>แฟ้มภาพผู้เล่น<br><span>คนที่ลูกศรชี้นั่นแหละ</span></h2></div><div class="album-tools"><button class="button button-outline" id="change-cover-button" type="button">เปลี่ยนรูปหน้าปก</button><button class="button button-dark add-media" type="button">＋ เพิ่มรูป / วิดีโอ</button></div></div>
+        <p class="album-subtitle">แฟ้มหลักฐานจากแก๊งค่ะ ว้าย รูปไหนแม่เลิศ แก๊งนี้เซฟไว้หมด</p>
+        <div class="gallery-grid" id="gallery-grid" aria-label="อัลบั้มรูปและวิดีโอ">
+          <article class="gallery-card gallery-tall" data-photo="assets/marked-night.jpg" role="button" tabindex="0" aria-label="เปิดรูปกลุ่มที่ทำเครื่องหมายไว้"><div class="gallery-image"><img src="assets/marked-night.jpg" alt="ภาพกลุ่มเพื่อนที่มีลูกศรชี้แพรว" loading="lazy"><span class="image-label">TARGET CONFIRMED</span></div><div class="gallery-caption"><span>ลูกศรชี้ชัดมากค่ะ แก๊งนี้หลักฐานแน่น</span><b>01</b></div></article>
+          <article class="gallery-card gallery-wide" data-photo="assets/marked-trio.jpg" role="button" tabindex="0" aria-label="เปิดรูปสามเพื่อนที่ทำเครื่องหมายไว้"><div class="gallery-image"><img src="assets/marked-trio.jpg" alt="ภาพเพื่อนสามคนพร้อมลูกศรชี้แพรว" loading="lazy"><span class="image-label">IDENTITY VERIFIED</span></div><div class="gallery-caption"><span>ทีมแม่ครบแก๊ง ถ่ายเพิ่มได้อีกสิบเจ็ดรูป</span><b>02</b></div></article>
+          <article class="gallery-card gallery-marked" data-photo="assets/marked-study.jpg" role="button" tabindex="0" aria-label="เปิดรูปภารกิจงานกลุ่มที่ทำเครื่องหมายไว้"><div class="gallery-image"><img src="assets/marked-study.jpg" alt="ภาพกลุ่มทำงานพร้อมลูกศรชี้แพรว" loading="lazy"><span class="image-label">OBJECTIVE: STUDY</span></div><div class="gallery-caption"><span>ภารกิจทีมเวิร์ก แม่เช็กครบทุกจุดแล้วแน่นอน</span><b>03</b></div></article>
+          <article class="gallery-card gallery-selfie" data-photo="assets/friend-selfie.jpg" role="button" tabindex="0" aria-label="เปิดรูปเซลฟี่กับเพื่อน"><div class="gallery-image"><img src="assets/friend-selfie.jpg" alt="เซลฟี่แพรวกับเพื่อน" loading="lazy"><span class="image-label">SQUAD PHOTO</span></div><div class="gallery-caption"><span>อีกใบเดียวจ้ะ ใบที่สิบเจ็ดแล้ว กรี๊ดดด</span><b>04</b></div></article>
+          <article class="gallery-card video-card" aria-label="วิดีโอความทรงจำ"><div class="video-wrap"><video id="birthday-video" src="assets/birthday-clip.mov" controls playsinline preload="metadata" aria-label="คลิปความทรงจำของแก๊ง"></video><span class="image-label">BONUS FOOTAGE</span><button class="video-play-button" id="video-play-button" type="button" aria-label="เล่นคลิปโบนัส"><span aria-hidden="true"></span> PLAY CLIP</button></div><div class="gallery-caption"><span>คลิปโบนัสจ้ะแม่ ดูจบแล้วค่อยกลับไปกินต่อ</span><b>PLAY</b></div></article>
+          <div class="gallery-drop" id="gallery-drop"><span class="drop-icon" aria-hidden="true">＋</span><strong>มีรูปเพิ่มไหมคะแม่</strong><span>เลือกไฟล์ หรือลากมาวางในอัลบั้มได้เลยจ้า</span><button type="button" class="text-button add-media">เลือกรูปหรือวิดีโอ</button></div>
+        </div>
+        <p class="local-note">เพิ่มหรือเปลี่ยนสื่อได้ในหน้านี้ ไฟล์ที่เลือกจะแสดงเฉพาะในเบราว์เซอร์เครื่องนี้</p>
+      </div></section>
+      <section class="wish-section wrap" id="wishes"><div class="wish-card">
+        <div class="wish-left"><span class="section-kicker">FINAL ROUND / พูดจริงจากแก๊งหนึ่งที</span><h2>กูมั่นใจ<br>ในตัว <span>มึง</span> นะ</h2><p class="heartfelt-note">บางวันมึงอาจไม่มั่นใจในตัวเอง แต่กูเห็นว่ามึงรอบคอบ ใส่ใจ และเป็นคนที่เพื่อนฝากอะไรไว้ได้เสมอนะ</p><p>สุขสันต์วันเกิดนะมึง ขอให้ปีนี้มีแต่เรื่องดี ๆ ให้ยิ้ม ได้กินของอร่อยแบบไม่ต้องรีบ และมีเพื่อนคอยซัพพอร์ตอยู่ข้าง ๆ เสมอ</p><div class="signature">แก๊งนี้รักแพรวนะจ๊ะ</div></div>
+        <div class="cake-area"><div class="cake-note">ภารกิจลับ<br>แตะเทียนหนึ่งที</div><button class="cake-button" id="blow-button" type="button" aria-label="เป่าเทียนวันเกิด"><span class="flame" id="flame" aria-hidden="true"></span><span class="candle"></span><span class="cake-top"></span><span class="cake-body"><i></i><i></i><i></i></span><span class="cake-plate"></span></button><p id="cake-message" aria-live="polite">อธิษฐานได้เลยนะแม่ วันนี้แก๊งยอมให้ขอทุกอย่าง</p></div>
+        <span class="wish-doodle doodle-one" aria-hidden="true"></span><span class="wish-doodle doodle-two" aria-hidden="true"></span>
+      </div></section>
+      <footer class="footer wrap"><a class="brand" href="#top"><span class="brand-mark">BP</span> BIRTHDAY PROTOCOL</a><p>เว็บนี้ตังทำคนเดียว คนมึนประจำแก๊งที่คอยซัพพอร์ตตัวแม่เสมอจ้ะ</p><a href="#top" class="back-top">กลับขึ้นข้างบน ↑</a></footer>
+    </main>
+    <input id="media-input" type="file" accept="image/*,video/*" multiple hidden>
+    <input id="cover-input" type="file" accept="image/*" hidden>
+    <audio id="background-song" src="assets/valorant-ost.mp4" loop preload="none"></audio>
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="ดูรูปขนาดใหญ่" hidden><button class="lightbox-close" type="button" aria-label="ปิด">×</button><div class="lightbox-content" id="lightbox-content"></div></div>
+    <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+    <div class="surprise-loader" id="surprise-loader" hidden role="status" aria-live="polite"><div class="loader-panel"><span class="loader-mark" aria-hidden="true"></span><p>LOADING BIRTHDAY EVENT</p><h2>กำลังโหลดภารกิจวันเกิด</h2><span class="loader-status">รอแป๊บนะแม่ ตัวแม่ยังเคี้ยวข้าวไม่เสร็จ</span><div class="loader-progress"><i></i></div></div></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
