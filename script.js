@@ -1,5 +1,5 @@
-const demoUsername = "papraew";
-const demoAccessCode = "18122004";
+const demoUsername = "qa-reviewer";
+const demoAccessCode = "QA-ACCESS-7429";
 const entryForm = document.querySelector("#entry-form");
 const gate = document.querySelector("#gate");
 const reviewConsole = document.querySelector("#review-console");
